@@ -1,0 +1,119 @@
+﻿@{
+    ViewData["Title"] = "Accueil";
+}
+
+<!-- Section Hero -->
+<section class="text-center py-5" style="background: linear-gradient(135deg, #344E41, #588157); color:white;">
+    <div class="container">
+        <span class="badge bg-light text-dark mb-3">🔥 Accessible pour tous</span>
+
+        <h1 class="display-4 fw-bold mb-3">
+            Transcription Vocale <br /> en Temps Réel
+        </h1>
+
+        <p class="lead mx-auto" style="max-width: 650px;">
+            Une application web conçue pour aider les personnes malentendantes
+            à transcrire la parole instantanément, avec lecture vocale et visualisation audio.
+        </p>
+
+        <div class="mt-4">
+            <a href="#" class="btn btn-light rounded-pill px-4 py-2 fw-semibold me-3">
+                🚀 Commencer maintenant
+            </a>
+            <a href="#" class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold">
+                🔍 Découvrir
+            </a>
+        </div>
+
+        <div class="d-flex justify-content-center gap-5 mt-5">
+            <div class="text-center">
+                <span class="fw-bold fs-4">100%</span><br />
+                Gratuit
+            </div>
+            <div class="text-center">
+                <i class="bi bi-shield-lock-fill fs-4"></i><br />
+                Privé
+            </div>
+            <div class="text-center">
+                ⚡ Temps Réel
+            </div>
+            <div class="text-center">
+                ✅ Accessible
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section Fonctionnalités -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Pourquoi choisir MSLWEB ?</h2>
+
+        <div class="row g-4">
+            @* Fonctionnalité *@
+            @{
+                var features = new[]
+                {
+                        new {Icon="mic", Title="Transcription Instantanée", Desc="Transformez la parole en texte en temps réel."},
+                        new {Icon="volume-up-fill", Title="Lecture Vocale", Desc="Faites lire vos transcriptions à haute voix."},
+                        new {Icon="bar-chart-line-fill", Title="Statistiques en Direct", Desc="Analyse automatisée de la transcription."},
+                        new {Icon="eye-fill", Title="Visualisation Audio", Desc="Graphique animé des fréquences vocales."},
+                        new {Icon="palette-fill", Title="Personnalisable", Desc="Couleurs, tailles de texte, mode sombre…"},
+                        new {Icon="save-fill", Title="Sauvegarde Facile", Desc="Exportez vos transcriptions en 1 clic."}
+                        };
+            }
+
+            @foreach (var feature in features)
+            {
+                <div class="col-md-4">
+                    <div class="p-4 text-center rounded shadow-sm h-100 bg-white">
+                        <i class="bi bi-@feature.Icon fs-1 mb-3 text-success"></i>
+                        <h5 class="fw-bold">@feature.Title</h5>
+                        <p class="text-muted small">@feature.Desc</p>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- Section Comment ça marche -->
+<section class="py-5 text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-4">Comment ça marche ?</h2>
+        <p class="text-muted mb-5">Simple, rapide et efficace</p>
+
+        <div class="row g-5 justify-content-center">
+            <div class="col-md-3">
+                <div class="step mb-3 fw-bold">1</div>
+                <i class="bi bi-mic-fill fs-1 text-success"></i>
+                <h6 class="fw-bold mt-3">Activez le micro</h6>
+                <p class="small text-muted">Autorisez l’accès au microphone</p>
+            </div>
+            <div class="col-md-3">
+                <div class="step mb-3 fw-bold">2</div>
+                <i class="bi bi-megaphone-fill fs-1 text-success"></i>
+                <h6 class="fw-bold mt-3">Parlez naturellement</h6>
+                <p class="small text-muted">Texte visible instantanément</p>
+            </div>
+            <div class="col-md-3">
+                <div class="step mb-3 fw-bold">3</div>
+                <i class="bi bi-check-all fs-1 text-success"></i>
+                <h6 class="fw-bold mt-3">Utilisez le texte</h6>
+                <p class="small text-muted">Copiez, écoutez ou téléchargez</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section Final -->
+<section class="py-5" style="background: #344E41;">
+    <div class="container text-center text-white">
+        <h2 class="fw-bold mb-3">Prêt à commencer ?</h2>
+        <p class="mb-4">Rejoignez les utilisateurs qui font confiance à MSLWEB</p>
+
+        <a href="#" class="btn btn-light px-4 py-2 rounded-pill fw-bold">
+            🚀 Accéder à l’application
+        </a>
+    </div>
+</section>
